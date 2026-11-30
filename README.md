@@ -62,7 +62,7 @@ Sweety-Project/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/PrathmeshDindokar/Sweety-Blood-Glucose-Tracker.git
 cd Sweety-Project
 ```
 
@@ -152,3 +152,9 @@ Open the local URL provided by Vite.
 ## Author
 
 Developed as a Junior Full Stack Developer assignment.
+
+## Demo Login Credentials
+
+Email: demo@sweety.com
+
+Password: Demo@123
