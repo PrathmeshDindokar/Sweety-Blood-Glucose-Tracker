@@ -158,3 +158,18 @@ Developed as a Junior Full Stack Developer assignment.
 Email: demo@sweety.com
 
 Password: Demo@123
+
+## Notes
+
+### Assumptions
+- Each user can manage only their own blood glucose readings.
+- A user can add one reading per time slot per day.
+- A maximum of four readings is allowed per day.
+- Monthly reports show month-to-date data, while the previous monthly report covers the complete previous month.
+
+### Future Improvements
+- Add pagination to the readings API.
+- Improve automated frontend and backend test coverage.
+- Add Docker support for easier setup and deployment.
+- Improve reporting with additional filters and visualizations.
+-
